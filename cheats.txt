@@ -1,0 +1,4 @@
+So far what I found: 
+
+Turn off ads: 
+  adplayer = false
